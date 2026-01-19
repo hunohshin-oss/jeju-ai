@@ -1,0 +1,8 @@
+{
+  "name": "J-Tourism AI Connect",
+  "description": "A smart campus assistant for Jeju Tourism University students, featuring campus navigation, study support, and career guidance with a modern aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
